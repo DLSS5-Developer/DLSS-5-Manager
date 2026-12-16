@@ -20,6 +20,5 @@ Thumbs.db
 .DS_Store
 
 # Local cache & test DLLs
-*.dll
 Backups/
 logs/
