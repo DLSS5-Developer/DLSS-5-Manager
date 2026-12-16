@@ -16,8 +16,6 @@
 
 
 
-https://github.com/user-attachments/assets/7d1c17b4-325a-4f3e-b3bc-cf2e9eb0441d
-
 
 
 </div>
