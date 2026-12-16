@@ -4,7 +4,7 @@
 
 # DLSS 5 Manager
 
-**Lightweight, high-speed NVIDIA DLSS 5 DLL manager, preset switcher, and Frame Generation toolkit for Windows.**
+**Lightweight, high-speed NVIDIA DLSS 5 DLL manager, preset switcher, and Frame Generation toolkit for Games.**
 
 [![Latest Release](https://img.shields.io/github/v/release/DLSS5-Developer/DLSS-5-Manager?style=for-the-badge&logo=github&color=76b900)](https://github.com/DLSS5-Developer/DLSS-5-Manager/releases/latest)
 [![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011%20(x64)-0078D6?style=for-the-badge&logo=windows)](https://github.com/DLSS5-Developer/DLSS-5-Manager/releases)
@@ -22,7 +22,7 @@
 
 ## Overview
 
-**DLSS 5 Manager** is a compact, native Windows desktop utility engineered to manage, update, and fine-tune NVIDIA DLSS 5 libraries across your entire PC game collection. Instead of bloated multi-hundred-megabyte packages, manual file hunting, or risky registry tweaks, you get full control over Super Resolution, Frame Generation, and Ray Reconstruction in one fast interface.
+**DLSS 5 Manager** is a the first intelligent manager and one-click mod installer for DLSS 5, ReShade, OptiScaler and Live Flow. Instead of bloated multi-hundred-megabyte packages, manual file hunting, or risky registry tweaks, you get full control over Super Resolution, Frame Generation, and Ray Reconstruction in one fast interface.
 
 ---
 
