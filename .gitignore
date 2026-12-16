@@ -1,0 +1,25 @@
+# Build outputs
+bin/
+obj/
+dist/
+build/
+target/
+publish/
+staging/
+*.zip
+*.exe
+*.msi
+
+# IDE & OS files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+Thumbs.db
+.DS_Store
+
+# Local cache & test DLLs
+*.dll
+Backups/
+logs/
