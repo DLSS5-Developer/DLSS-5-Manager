@@ -14,7 +14,11 @@
 
 <br />
 
-<img src="assets/demo.gif" alt="DLSS 5 Manager Live Demo" width="860" />
+
+
+https://github.com/user-attachments/assets/7d1c17b4-325a-4f3e-b3bc-cf2e9eb0441d
+
+
 
 </div>
 
