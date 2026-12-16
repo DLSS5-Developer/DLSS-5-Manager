@@ -22,4 +22,4 @@
    - Maintains a `manifest.json` index tracking original file timestamps, version numbers, and active overrides.
 
 4. **Preset & Override Controller**
-   - Applies per-game DLSS 5 rendering preset overrides cleanly without modifying global system driver files.
+   - Applies per-game DLSS 5 rendering preset overrides cleanly without modifying global system driver files
