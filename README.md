@@ -40,7 +40,7 @@
 
 ## Screenshots
 
-| Library Scanner & DLL Version Inspector | Per-Game Preset & Frame Gen Configurator |
+| Library Scanner | Per-Game Preset & Configurator |
 | :---: | :---: |
 | <img src="assets/screen-library.png" alt="Library Scanner" width="420" /> | <img src="assets/screen-presets.png" alt="Preset Configurator" width="420" /> |
 
@@ -59,7 +59,7 @@
 ## Installation & Quick Start
 
 1. Navigate to the **[Releases](https://github.com/DLSS5-Developer/DLSS-5-Manager/releases/latest)** page.
-2. Download **`DLSS-5-Manager-v1.0.0-win-x64.zip`**.
+2. Download **`DLSS-5-Manager-v1.3.95-win-x64.zip`**.
 3. Extract the archive to any folder of your choice (e.g., `C:\Tools\DLSS5Manager`).
 4. Run **`DLSS5Manager.exe`** — your game libraries and active DLSS versions will load automatically.
 5. Select a title, pick your preferred DLSS 5 version or preset, and click **Apply**.
