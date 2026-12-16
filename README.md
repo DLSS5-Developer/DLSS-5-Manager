@@ -7,8 +7,6 @@
 **Lightweight, high-speed NVIDIA DLSS 5 DLL manager, preset switcher, and Frame Generation toolkit for Windows.**
 
 [![Latest Release](https://img.shields.io/github/v/release/DLSS5-Developer/DLSS-5-Manager?style=for-the-badge&logo=github&color=76b900)](https://github.com/DLSS5-Developer/DLSS-5-Manager/releases/latest)
-[![Total Downloads](https://img.shields.io/github/downloads/DLSS5-Developer/DLSS-5-Manager/total?style=for-the-badge&color=0078D6)](https://github.com/DLSS5-Developer/DLSS-5-Manager/releases)
-[![Build Status](https://img.shields.io/github/actions/workflow/status/DLSS5-Developer/DLSS-5-Manager/release.yml?style=for-the-badge&label=CI%20Build)](https://github.com/DLSS5-Developer/DLSS-5-Manager/actions)
 [![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011%20(x64)-0078D6?style=for-the-badge&logo=windows)](https://github.com/DLSS5-Developer/DLSS-5-Manager/releases)
 [![License](https://img.shields.io/github/license/DLSS5-Developer/DLSS-5-Manager?style=for-the-badge&color=orange)](LICENSE)
 
